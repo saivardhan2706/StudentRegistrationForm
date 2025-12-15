@@ -1,0 +1,51 @@
+﻿.student-form{
+    max-width:500px;
+    padding:25px ;
+    margin:40px auto;
+    background-color:#ffffff;
+    border-radius:2px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.1)
+}
+
+.student-form .form-group{
+    margin-bottom:18px;
+}
+.student-form label{
+    font-weight:600;
+    margin-bottom:6px;
+    display:block;
+}
+    .student-form .form-control {
+        border-radius: 8px;
+        padding: 10px;
+        border: 1px solid #ced4da;
+        transition: border-color 0.3s, box-shadow 0.3s;
+    }
+
+        /* Focus effect */
+        .student-form .form-control:focus {
+            border-color: #0d6efd;
+            box-shadow: 0 0 0 0.2rem rgba(13, 110, 253, 0.25);
+        }
+
+    /* Validation message */
+    .student-form .text-danger {
+        font-size: 0.85rem;
+    }
+
+/* Submit button */
+.submit-btn {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    font-weight: 600;
+    margin-top: 10px;
+}
+.back-btn {
+    width: 100%;
+    padding:10px;
+    background-color: blueviolet;
+    border-radius: 8px;
+    font-weight: 600;
+    margin-top: 10px;
+}

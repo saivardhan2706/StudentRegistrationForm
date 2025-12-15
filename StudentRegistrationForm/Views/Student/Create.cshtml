@@ -1,0 +1,49 @@
+﻿@model Student
+
+@section Styles {
+    <link rel="stylesheet" href="~/css/Student/Create.css" />
+}
+
+<div class="container student-form">
+    <form asp-action="Create" method="post">
+
+        <div class="form-group">
+            <label>Name</label>
+            <input asp-for="Name" class="form-control" />
+            <span asp-validation-for="Name" class="text-danger"></span>
+        </div>
+
+        <div class="form-group">
+            <label>Age</label>
+            <input asp-for="Age" class="form-control" />
+            <span asp-validation-for="Age" class="text-danger"></span>
+        </div>
+
+        <div class="form-group">
+            <label>Email</label>
+            <input asp-for="Email" class="form-control" />
+            <span asp-validation-for="Email" class="text-danger"></span>
+        </div>
+
+        <div class="form-group">
+            <label>Courses</label>
+            <select asp-for="Course" class="form-control">
+                <option value="">-- Select Option --</option>
+                <option value=".Net">.Net</option>
+                <option value="Java">Java</option>
+                <option value="Python">Python</option>
+                <option value="Testing">Testing</option>
+            </select>
+            <span asp-validation-for="Course" class="text-danger"></span>
+        </div>
+
+        <button type="submit" class="btn btn-primary submit-btn">
+            Submit
+        </button>
+       <a asp-action="Index" class="btn back-btn"> Back</a>
+
+    </form>
+</div>
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

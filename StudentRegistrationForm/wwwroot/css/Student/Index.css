@@ -1,0 +1,55 @@
+﻿.main-container {
+    width: 80%;
+    margin: auto;
+    margin-top: 30px;
+}
+
+.student-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+
+    .student-table th {
+        background: #343a40;
+        color: white;
+        padding: 10px;
+    }
+
+    .student-table td {
+        padding: 10px;
+        border-bottom: 1px solid #ddd;
+    }
+
+    .student-table tr:hover {
+        background: #f2f2f2;
+    }
+
+.Create {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    background-color: brown;
+    color: white;
+    width: 150px;
+    padding: 8px 12px;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: background-color 0.3s, transform 0.2s;
+}
+.Create-Wrapper {
+    display: flex;
+    justify-content: flex-end;
+}
+.alert {
+    padding: 12px;
+    border-radius: 5px;
+    margin-bottom: 15px;
+}
+
+.alert-success {
+    background-color: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+}

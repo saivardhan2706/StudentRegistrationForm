@@ -1,0 +1,55 @@
+﻿@model IEnumerable<Student>
+
+@section Styles {
+	<link rel="stylesheet" href="~/css/Student/Index.css" />
+}
+<div class="main-container">
+	<h2>Students</h2>
+	<div class="Create-Wrapper">
+	<a asp-action="Create" class=" btn Create">Add Student</a>
+		
+	</div>
+
+
+	<table class="student-table">
+		<tr>
+			<th>Name</th>
+			<th>Email</th>
+			<th>Age</th>
+			<th>Courses</th>
+			<th></th>
+		</tr>
+		@foreach(var s in Model)
+		{
+			<tr>
+				<td>@s.Name</td>
+				<td>@s.Age</td>
+				<td>@s.Email</td>
+				<td>@s.Course</td>
+				<td>
+					<a asp-action="Edit" asp-route-id="@s.Id" class="btn btn-warning">Edit</a>
+					<a asp-action="Delete" asp-route-id="@s.Id" class="btn btn-danger">Delete</a>
+
+				</td>
+			</tr>
+		}
+
+	</table>
+
+</div>
+@if (TempData["ToastMessage"] != null)
+{
+	<div class="toast-container position-fixed top-0 end-0 p-3">
+		<div class="toast text-bg-@TempData["ToastType"] show" role="alert">
+			<div class="toast-body">
+				@TempData["ToastMessage"]
+			</div>
+		</div>
+	</div>
+
+	<script>
+		const toastEl = document.querySelector('.toast');
+		const toast = new bootstrap.Toast(toastEl, { delay: 3000 });
+		toast.show();
+	</script>
+}
